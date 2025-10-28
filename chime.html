@@ -1,0 +1,542 @@
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chime</title>
+    <meta charset="utf-8">
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+    <style>
+        body{
+            margin: 0;
+        }
+        .navbar-toggle{
+            background-color: rgb(55,190,55);
+            border: none;
+        }
+        .icon-bar{
+            background-color: white;
+        }
+        .carousel-inner{
+            background-color: #10836c;
+            color:#002e1f;
+            padding: 100px 60px;
+        }
+        .chime-box{
+            background-color: white;
+            color: #003b2f;
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: 40px;
+        }
+             #section1 {
+                padding-top: 30px; padding-bottom: 30px; min-height:750px; color: #0D4029; background-color: rgb(221, 225, 164);
+            }
+             #section2 {
+                padding-top: 30px; padding-bottom: 30px;  min-height: 750px; color: #0D4029; background-color:  rgb(206, 234, 214);
+            }
+             #section3 {
+                padding-top: 30px; padding-bottom: 30px;  min-height: auto; color: #0D4029; background-color: rgb(221, 225, 164);
+            }
+             #section4 {
+                padding-top: 30px; padding-bottom: 30px;  min-height: auto; color: #0D4029; background-color:rgb(206, 234, 214);
+            }
+            #section5 {
+                padding-top: 30px; padding-bottom: 30px; min-height: auto; color: #0D4029; background-color: rgb(221, 225, 164);
+            }
+            #section6 {
+                padding-top: 30px; padding-bottom: 30px;  min-height: auto; color: white; background-color: rgb(3, 44, 10);
+            }
+             #section7 {
+               padding-top: 30px; padding-bottom: 30px; min-height: auto; color: #0D4029; background-color: rgb(206, 234, 214);
+            }
+            #section8 {
+                padding-top: 30px; padding-bottom: 30px;  min-height: auto; color: #0D4029; background-color:rgb(221, 225, 164);
+            }
+            #section9 {
+                padding-top: 30px; padding-bottom: 30px; min-height: auto; color: #0D4029; background-color:rgb(206, 234, 214);
+            }
+            #section10 {
+                padding-top: 30px; padding-bottom: 30px;  min-height: auto; color: #0D4029; background-color: rgb(221, 225, 164);
+            }
+            #section11 {
+                padding-top: 30px; padding-bottom: 30px;  min-height: auto; color: #ffffff; background-color: rgb(3, 44, 10);
+            }
+            #section12 {
+                padding-top: 30px; padding-bottom: 30px;  min-height: auto; color: #0D4029; background-color: rgb(221, 225, 164);
+            }
+            #section13 {
+               padding-top: 30px; padding-bottom: 30px;  min-height: auto; color: #0D4029; background-color: rgb(206, 234, 214);
+            }
+    </style>
+</head>
+<!--Fixed navbar-->
+<body data-spy="scroll" data-target=".navbar" data-offset="50">
+<section>
+    <nav class="navbar navbar-inverse navbar-fixed-top" style="background-color: rgb(255, 255, 255);">
+        <div class="container-fluid">
+            <!--3 line  toggle button-->
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <!--chime logo-->
+                <a class="navbar-brand" href="chime.html">
+                    <img class="img-responsive" src="https://chime-mobile-assets.prod-ext.chmfin.com/prod/images/ck.logo.chime.chime_green.small.registered@3x.png" alt="chime" width="66" height="19"> 
+                </a>
+            </div>
+            <!--pages in header-->
+            <div class="collapse navbar-collapse" id="myNavbar">
+                <ul class="nav navbar-nav">
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="Members.html">Members</a></li>
+                    <li><a href="feefree.html">Fee-free Banking</a> </li>
+                </ul>
+                <!--right side navbar-->
+                <ul class="nav navbar-nav navbar-right">
+                    <li><button class="btn btn-success navbar-btn">Get Started</button></li>
+                   <li><a href="#"><span class="glyphicon glyphicon-user"></span>Login</a> </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</section>
+<section>
+<!--carousel plugins-->
+<div class="container-fluid">
+    <div id="myCarousel" class="carousel slide" data-ride="carousel">
+            <!--Indicatores(...)-->
+            <ol class="carousel-indicators">
+                <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+                <li data-target="#myCarousel" data-slide-to="1" ></li>
+                <li data-target="#myCarousel" data-slide-to="2" ></li>
+                
+            </ol>
+
+        <!--wrapper for slides-->
+        <div class="carousel-inner">
+            <!--slide 1-->
+            <div class="item active">
+                <div class="container">
+                    <div class="row">
+                       <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                            <h1 style="font-size: 55px; margin-bottom: 15px;">Everyday, fee-free banking.</h1>
+                            <p style="font-size:20px; margin-bottom: 50px;">Open a Chime Checking Account for more ways to deposit and access your money <a href="#" style="text-decoration: underline; color:#002e1f;">without fees.*</a></p>
+                            <!--email form-->
+                            <div class="form-group">
+                                <input type="email" class="form-control" placeholder="Enter Your Email" style="width:70%;">
+                                <button class="btn btn-success" style="background-color: rgb(13, 46, 13); ">Get Started</button>
+                            </div>
+                            <p><a href="#" style="text-decoration: underline; color:#002e1f";>Already have an account</a></p>
+                            <p style="color: #002e1f;">Chime is a financial technology company, not a bank. 
+                            Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A.; Members FDIC</p>
+                            <p style="color: #002e1f;">Learn how we collect and use your information by visiting our <a href="#" style="text-decoration: underline; color:#002e1f;">Privacy Notice </a></p>
+                        </div>
+                        <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                            <img class="img-rounded img-responsive" src="https://images.ctfassets.net/ao7gxs2zk32d/7k5KgzfUM0ZF3LxX3CVPza/43b80d577228eec626bc27d6f48fef48/Hero-Contentful-1920x1440-2x.webp?fm=webp&w=1920&h=1440&fit=fill&q=75" alt="Chime app" width="100%">
+                        </div>
+                    </div>
+                </div>    
+            </div> 
+            <!--slide 2-->
+            <div class="item">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                             <h1 style="font-size: 55px; margin-bottom: 15px;">Get paid up to 2 days early with direct deposit</h1>
+                            <!--email form-->
+                            <div class="form-group">
+                                <input type="email" class="form-control" placeholder="Enter Your Email" style="width:70%;">
+                                <button class="btn btn-success" style="background-color: rgb(13, 46, 13); ">Get Started</button>
+                            </div>
+                            <p><a href="#" style="text-decoration: underline; color:#002e1f";>Already have an account</a></p>
+                            <p style="color: #002e1f;">Chime is a financial technology company, not a bank. 
+                            Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A.; Members FDIC</p>
+                            <p style="color: #002e1f;">Learn how we collect and use your information by visiting our <a href="#" style="text-decoration: underline; color:#002e1f";>Privacy Notice </a></p>
+                        </div>
+                        <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                            <img class="img-rounded img-responsive" src="https://images.ctfassets.net/ao7gxs2zk32d/1UM1gKzztEMs4fcAWJp3I3/3dae585fda638c3b0ba7d7922b17b8e7/hero-6.png?fm=webp&w=1920&h=1440&fit=fill&q=75" alt="Chime app" width="100%">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--slide 3-->
+            <div class="item">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                             <h1 style="font-size: 55px; margin-bottom: 15px;">The #1 most loved banking app.</h1>
+                        <!--email form-->
+                            <div class="form-group">
+                                <input type="email" class="form-control" placeholder="Enter Your Email" style="width:70%;">
+                                <button class="btn btn-success" style="background-color: rgb(13, 46, 13); ">Get Started</button>
+                            </div>
+                            <p><a href="#" style="text-decoration: underline; color:#002e1f";>Already have an account</a></p>
+                            <p style="color: #002e1f;">Chime is a financial technology company, not a bank. 
+                            Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A.; Members FDIC</p>
+                            <p style="color: #002e1f;">Learn how we collect and use your information by visiting our <a href="#" style="text-decoration: underline; color:#002e1f";>Privacy Notice </a></p>
+                        </div>
+                        <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                            <img class="img-rounded img-responsive" src="https://images.ctfassets.net/ao7gxs2zk32d/4B6sk8Ejk5T63myPaBxERB/cdc189d2c03bd51154982546ac7f4909/hero-3.png?fm=webp&w=1920&h=1440&fit=fill&q=75" alt="Chime app" width="100%">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+         <!--left right control-->
+        <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+            <span class="glyphicon glyphicon-chevron-left"></span>
+        </a>
+        <a class="right carousel-control" href="#myCarousel" data-slide="next">
+            <span class="glyphicon glyphicon-chevron-right"></span>
+        </a>
+    </div>
+    
+</div>
+</section>
+
+<section>
+    <div id="section1" class="container-fluid">
+        <div class="container">
+             <!--contaoner row 1-->
+            <div class="row" style="border-bottom: solid; padding-bottom: 30px;">
+                <div class="col-md-2 col-sm-2 col-lg-2 col-xs-2" style="border-right: solid;">
+                    <h4>Featured in:</h4>
+                   
+                </div>
+                <div class="col-md-2 col-sm-2 col-lg-2 col-xs-2">
+                    <img class="img-responsive" src="https://images.ctfassets.net/ao7gxs2zk32d/3bm4xiG8yilAjqZwg9JiMp/e5d69b03831b282def7e0e9e9c323edd/Forbes-desktop.svg?w=384&fit=fill&q=75" alt="Forbes">
+                </div>
+                <div class="col-md-3 col-sm-3 col-lg-3 col-xs-3">
+                    <img class="img-responsive"  src="https://images.ctfassets.net/ao7gxs2zk32d/56RSd0Uo0dbqVmNkHYUK43/1a2caa82175e262af908261122d04c56/NYT-desktop.svg?w=640&fit=fill&q=75" alt="The new york times">
+                </div>
+                <div class="col-md-3 col-sm-3 col-lg-3 col-xs-3">
+                    <img  class="img-responsive" src="https://images.ctfassets.net/ao7gxs2zk32d/3pYFt8T5SK1aOsv8C3kgeo/d3639f7798e81a53ddcb52931797a6c3/Fast_Company.svg?w=640&fit=fill&q=75" alt="fast company">
+                </div>
+                <div class="col-md-2 col-sm-2 col-lg-2 col-xs-2">
+                    <img class="img-responsive"  src="https://images.ctfassets.net/ao7gxs2zk32d/3mIILUHYRvYnApK9EkpsiH/dd2d666dfa1d834cddd109065741336a/TC.svg?w=256&fit=fill&q=75" alt="tc">
+                </div>
+            </div>
+            <!--contaoner row 2-->
+            <div class="row" style="padding-top: 60px;">
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <h1  style="font-size: 55px; margin-bottom: 15px; padding-top: 150px;">Overdraft fee-free with SpotMe</h1>
+                    <p style="font-family: serif;">We’ll spot you up to $200 on debit card purchases with no overdraft fees. Eligibility requirements apply.</p><br>
+                    <button class="btn" style="background-color: #1ec677; color: rgb(13, 12, 12);">Learn more</button>
+                </div>
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <img class="img-rounded img-responsive" src="https://images.ctfassets.net/ao7gxs2zk32d/61BTKsVXHOwgE0DhYSSrQj/15326eeefa014f422c699f1aa04770fe/spotme_1x1.png?fm=webp&w=1920&h=1920&fit=fill&q=75" alt="spotme" width="100%" height="50%">
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</section>
+<!--section 2-->
+<section>
+    <div class="container-fluid" id="section2">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <img class="img-responsive img-rounded" src="https://images.ctfassets.net/ao7gxs2zk32d/4Ibm3fTslPQCKPokdFPMmm/f8553b9a0681337e7287d4deaca7650d/1_1-get-paid.png?fm=webp&w=1920&h=1920&fit=fill&q=75" alt="Pay" width="100%">
+                </div>
+                 <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <h1 style="font-size: 55px; margin-bottom: 15px; padding-top: 150px;" >Get paid when you say.</h1>
+                    <p style="font-family: serif;">Life doesn’t wait for payday, and you shouldn’t have to either. 
+                        Get up to $5003 of your pay before payday.
+                         Finally, you’re in control. There’s no interest. 
+                         No credit check. No mandatory fees.</p><br>
+                    <button class="btn" style="background-color: #1ec677; color: rgb(13, 12, 12);">Learn more</button>
+                </div>
+            </div>
+        </div>    
+    </div>
+</section>
+<!--section 3-->
+<section>
+    <div id="section3" class="container-fluid">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <img class="img-responsive img-rounded" src="https://images.ctfassets.net/ao7gxs2zk32d/7sDJzcFlWL0OhGp6bunHnF/10b173f065ec709eb76982f0c4e8d3fe/4_3-paid-early.png?fm=webp&w=1920&h=1441&fit=fill&q=75" alt="Paid early" width="100%">
+                </div>
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <h1 style="font-size: 55px; margin-bottom: 15px; padding-top: 150px;" >Get paid early.</h1>
+                    <p style="font-family: serif;">Set up direct deposit and get your paycheck up to 2 days earlier than some of your co-workers!</p><br>
+                    <button class="btn" style="background-color: #1ec677; color: rgb(13, 12, 12);">Learn more</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--section 4-->
+<section>
+    <div id="section4" class="container-fluid">
+        <div class="container">
+            <h1 style="font-size: 135px;  margin-bottom: 15px;">Say goodbye to monthly fees.</h1>
+            <p style="font-family: serif;">No overdraft fees. No minimum balance. No monthly fees. No foreign transaction fees. 47K+ fee-free ATMs6 at stores you love, like Walgreens®, CVS®, 7-Eleven®, and Circle K. Out-of-network fees apply.</p><br>
+            <button class="btn" style="background-color:#1ec677; color: rgb(13, 12, 12);">Learn more</button>
+               
+        </div>
+
+    </div>
+</section>
+<!--section 5-->
+<section>
+    <div id="section5" class="container-fluid">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <img class="img-responsive img-rounded" src="https://images.ctfassets.net/ao7gxs2zk32d/3cZuDrgIVGnkVBEkvr0O6V/6d16555c881d7309f16c3ce512fbe3ab/chimecard.png?fm=webp&w=1920&h=1921&fit=fill&q=75" alt="chime card" width="100%">
+                </div>
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <h1 style="font-size: 55px; margin-bottom: 15px; padding-top: 150px;" >Chime Card. Cash back and credit up.</h1>
+                    <p style="font-family: serif;">1.5% cash back on rotating categories with Chime+‡, stress-free credit building**, and no annual fees or interest. Help increase your FICO Score by an average of 30 points.</p><br>
+                    <button class="btn" style="background-color: #1ec677; color: rgb(13, 12, 12);">Learn more</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--section 6-->
+<!-- Two box section -->
+<section>
+    <div id="section6" class="container-fluid">
+        <div class="container">
+            <div class="row">
+                <!--box 1-->
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <h2 style="font-size: 45px; font-family: sans-serif;">Unlock Chime+ for free with direct deposit.</h2>
+                    <div class="chime-box">
+                         <img class="img-responsive" src="https://chime-mobile-assets.prod-ext.chmfin.com/prod/images/ck.logo.chime.chime_green.small.registered@3x.png" alt="chime" width="66" height="19"> 
+                        <h2 style="font-size: 45px;">Better banking on day one.</h2>
+                        <p>Get started with a Checking Account with no monthly fees.</p>
+                        <ul style="font-family: 'Times New Roman', Times, serif; font-size: 16.875px;">
+                            <li>No minimum balance or monthly fees.</li>
+                            <li>47K+ fee-free ATMs.</li>
+                            <li>Increase your FICO Score by an average of 30 points with on-time payments.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!--box 2-->
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <h4 style="font-family: 'Times New Roman', Times, serif; font-size: 20px;">When you move your qualifying direct deposit to Chime, you’ll get access to so much more with Chime+.</h4><br>
+                    <button class="btn" style="background-color: #1ec677; color: rgb(13, 12, 12);">Learn more</button>
+                    <div class="chime-box">
+                         <img class="img-responsive" src="https://chime-mobile-assets.prod-ext.chmfin.com/prod/images/ck.logo.chime.plus.secondary_green.small@3x.png" alt="chime+" width="66" height="19"> 
+                        <h2 style="font-size: 45px;">Level up to more — for free.</h2>
+                        <p>Higher savings and better benefits for financial progress. Unlock Chime+ when you set up a qualifying direct deposit.</p>
+                        <ul style="font-family: 'Times New Roman', Times, serif; font-size: 16.875px;">
+                            <li>3.50% APY on a high-yield savings account.</li>
+                            <li>Up to $500 of your pay before payday.</li>
+                            <li>Up to $200 fee-free overdraft coverage.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+<!--section 7-->
+<section>
+    <div class="container-fluid" id="section7">
+        <div class="container">
+             <div class="row" style="padding-top: 60px;">
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <h1  style="font-size: 55px; margin-bottom: 15px; padding-top: 150px;">Pay Anyone the fast,fee-free way.</h1>
+                    <p style="font-family: serif;">Pay friends and family fee-free, no matter what bank account they use. They can cash out instantly9 and securely, no sign-up needed.</p><br>
+                    <button class="btn" style="background-color: #1ec677; color: rgb(13, 12, 12);">Learn more</button>
+                </div>
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <img class="img-rounded img-responsive" src="https://images.ctfassets.net/ao7gxs2zk32d/7u5g5FZ02CiiE5AxArXMGl/2179ed1e7a05bc843d807a80027c0d53/4_3-pay-anyone.png?fm=webp&w=1920&h=1441&fit=fill&q=75" alt="spotme" width="100%" height="50%">
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+<!--section 8-->
+<section>
+    <div class="container-fluid" id="section8">
+        <div class="container">
+            <h2 style="font-size: 135px; color: #0D4029;">Make</h2>
+            <h2 style="font-size: 135px; color: #0D4029; margin-left: 200px;" > your money</h2>
+            <h2 style="font-size: 135px; color: #0D4029; margin-left: 500px;">grow fast.</h2>
+            <p style="margin-left: 620px;font-family: serif;">No minimum balance, and 3.50% Annual Percentage Yield (APY)—that’s 8x the national average.11 Direct deposit to get the best rate with Chime+.</p>
+            <button class="btn" style="background-color: #1ec677; color: rgb(13, 12, 12); margin-left: 620px;">Learn more</button>
+        </div>
+    </div>
+</section>
+
+<!--section 9-->
+<section>
+    <div id="section9" class="container-fluid">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <img class="img-responsive img-rounded" src="https://images.ctfassets.net/ao7gxs2zk32d/2NyQAxE5TMA77f2BJ4Gbvt/fbfd8a9667bb170ca2cfafd5a76f2443/1_1-walgreens.png?fm=webp&w=1920&h=1920&fit=fill&q=75" alt="fee-free cash" width="100%">
+                </div>
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <img class="img-responsive" src="https://images.ctfassets.net/ao7gxs2zk32d/3qNPpMYG6OsgTJslkyQiER/9e635532557d25ab80d2d619909d6b0d/eyebrow-image-walgreens__1_.png?fm=webp&w=640&h=105&fit=fill&q=75" alt="walgreens" width="225" height="36.91" style="margin-top: 20px;"> 
+                    <h1 style="font-size: 55px; margin-bottom: 15px;" >Make fee-free cash deposits at Walgreens®.</h1>
+                    <p style="font-family: serif;">Deposit cash fee-free, exclusively at Walgreens®. Walk right up to the counter at over 8,500 convenient locations.</p><br>
+                    <button class="btn" style="background-color: #1ec677; color: rgb(13, 12, 12);">Learn more</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--section 10-->
+<section>
+    <div class="container-fluid" id="section10">
+        <div class="container">
+            <div class="row" style="padding-top: 60px;">
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <h1  style="font-size: 55px; margin-bottom: 15px; padding-top: 150px;">Stay control with alerts.</h1>
+                    <p style="font-family: serif;">You’re always in-the-know with balance notifications and transaction alerts.</p><br>
+                    <button class="btn" style="background-color: #1ec677; color: rgb(13, 12, 12);">Learn more</button>
+                </div>
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <img class="img-rounded img-responsive" src="https://images.ctfassets.net/ao7gxs2zk32d/1MzY3JmSDJ87xzLZgFF3ut/340ee162bdcd22b3e5279c1e6a539cd8/1_1-control.png?fm=webp&w=1920&h=1920&fit=fill&q=75" alt="Alerts" width="100%" height="50%">
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!--section 11-->
+<section>
+    <div class="container-fluid" id="section11">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <h1  style="font-size: 55px; margin-bottom: 15px;">Security & Support you can trust.</h1>
+                    <img class="img-responsive" src="https://images.ctfassets.net/ao7gxs2zk32d/3RQ9OS3jMp5RLhSBQAN1wW/5495950c0e797452bcbeef8c70c996dc/security.png?fm=webp&w=1920&h=1365&fit=fill&q=75" alt="security" width="100%">
+                </div>
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <button class="btn" style="background-color:#1ec677; color: rgb(13, 12, 12); margin-top: 70px;">Learn more</button><br><br>
+                    <h2 style="border-top: solid; padding-top: 5px;">Serious Security</h2>
+                    <p style="font-family: serif;">Chime uses secure processes to protect your information and help prevent unauthorized use.</p>
+                    <h2 style="border-top: solid; padding-top: 5px;">Anytime, anywhere support</h2>
+                    <p style="font-family: serif;">If you need help, Chime’s support channels are standing by 24/7.
+                         Reach our friendly team by phone, email, in the app, or check out the Help Center.</p>
+                    <h2 style="border-top: solid; padding-top: 5px;">Visa® Zero Liability</h2>
+                    <p style="font-family: serif;">Chime cards are backed by Visa’s Zero Liability Policy13. You're covered if your card is lost, stolen, or fraudulently used.</p>
+                </div>      
+            </div>
+        </div>
+    </div>
+</section>
+<!--section 12-->
+<section>
+    <div class="container-fluid" id="section12">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                    <h1  style="font-size: 55px; margin-bottom: 15px; padding-top: 150px;">Get Started.</h1>
+                    <p style="font-family: serif;">Applying for an account is free and takes less than 2 minutes. It won’t affect your credit score!</p><br>
+                      <button class="btn" style="background-color:#1ec677; color: rgb(13, 12, 12);">Learn more</button>
+                </div>
+                <div class="col-sm-6 col-md-6 col-lg-6 col-xs-12">
+                   <img class="img-responsive" src="https://images.ctfassets.net/ao7gxs2zk32d/6tLKOx1607EOfIt5TlWpX0/c7d2fc79da6885cbbee04898a27be3b9/reviews.png?fm=webp&w=1920&h=1441&fit=fill&q=75" alt="get started" width="100%" style="margin-top: 20px;">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--section 13-->
+<section>
+    <div class="container-fluid" id="section13">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-2 col-md-2 col-lg-2 col-xs-2">
+                    <h4>Popular Features</h4>
+                    <p>Chime Debit Card</p>
+                    <p> Build Credit</p>
+                    <p>Checking Account</p>
+                    <p>High Yield Savings Account</p>
+                    <p>Get Paid Early</p>
+                    <p>Mypay</p>
+                            
+                </div>
+                <div class="col-sm-2 col-md-2 col-lg-2 col-xs-2">
+                    <h4>Company</h4>
+                    <p>About</p>
+                    <p>Investor Relations</p>
+                    <p>In the News</p>
+                    <p>Careers</p>
+                </div>
+                <div class="col-sm-2 col-md-2 col-lg-2 col-xs-2">
+                    <h4>Resources</h4>
+                    <p>In The Green</p>
+                    <p>Help Center</p>
+                    <p>Trust & Safety</p>
+                    <p>Savings Calculator</p>
+                    <p>Find an ATM</p>
+                    <p>Paycheck Calculator</p>
+                    <p >Chime Reviews</p>
+                </div>
+                <div class="col-sm-3 col-md-3 col-lg-3 col-xs-3">
+                    <h4>Privacy</h4>
+                    <p>Policies</p>
+                    <p>Chime U.S.</p>
+                    <p>Do Not Sell or Share My Personal Information</p>
+                    <p>Supporting Those With Disabilities</p>
+                </div>
+                <div class="col-sm-3 col-md-3 col-lg-3 col-xs-3">
+                    <h4>Contact</h4>
+                    <p>844-244-6363</p>
+                    <p>Become an Affiliate</p>
+                </div>
+            </div>
+            <p style="border-bottom: solid; padding-top: 30px;"></p>
+            <div class="row">
+                <div class="col-sm-12 col-md-12 col-lg-12 col-xs-12">
+                    <p>Chime® is a financial technology company, not an FDIC-insured bank. Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A., Members FDIC. Deposit insurance covers the failure of an insured bank. Certain conditions must be satisfied for pass-through deposit insurance coverage to apply.</p>
+                    <p>The Chime Visa® Debit Card, the secured Chime Credit Builder Visa® Credit Card, and the secured Chime Visa® Credit Card are issued by The Bancorp Bank, N.A. or Stride Bank, N.A., pursuant to a license from Visa U.S.A. Inc. and may be used everywhere Visa debit or credit cards are accepted. Please see the back of your Card for its issuing bank.</p>
+                    <p>Chime Checkbook: While Chime doesn’t issue personal checkbooks to write checks, Chime Checkbook gives you the freedom to send checks to anyone, anytime, from anywhere. See your issuing bank’s Deposit Account Agreement for full Chime Checkbook details.</p>
+                    <p>By clicking on some of the links above, you will leave the Chime website and be directed to a third-party website. The privacy practices of those third parties may differ from those of Chime. We recommend you review the privacy statements of those third party websites, as Chime is not responsible for those third parties' privacy or security practices.</p>
+                    <p>Opinions, advice, services, or other information or content expressed or contributed here by customers, users, or others, are those of the respective author(s) or contributor(s) and do not necessarily state or reflect those of The Bancorp Bank, N.A. and Stride Bank, N.A. (“Banks”). Banks are not responsible for the accuracy of any content provided by author(s) or contributor(s).</p>
+                    <p>APPLE and the Apple Logo are registered trademarks of Apple Inc. GOOGLE PLAY and the Google Play Logo are registered trademarks of Google LLC. Third-party trademarks referenced for informational purposes only; no endorsements implied.</p>
+                    <p>MyPay® line of credit provided by The Bancorp Bank, N.A. or Stride Bank, N.A. MyPay services provided by Chime Capital, LLC (NMLS 2316451).</p>
+                    <p>All third-party publication logos are trademarks of their respective owners and are used under license.</p>
+                    <p>Chime is recommended by more of its users in the 2024 Qualtrics® NPS study when compared to top national banks and select fintechs. THE #1 MOST LOVED BANKING APP is a Registered Trademark of Chime Financial, Inc.</p>
+                    <p>With a qualifying direct deposit, earn 1.5% cash back on eligible secured Chime Visa® Credit Card purchases. Please refer to the <a href="#" style="text-decoration: underline; color: black;">Secured Chime Visa® Credit Card - Cash Rewards Program Addendum</a> for details and more information on rotating cash back categories.</p>
+                    <p>To be eligible for Chime+™ status you must receive a qualifying direct deposit to your Chime Checking Account in the preceding 34 days. Certain products marketed as Chime+ benefits have additional eligibility requirements. While some Chime+ benefits may have associated fees, none of these fees are mandatory to access Chime+ benefits or to maintain Chime+ status. See Chime+ Terms and Conditions for details. CHIME+ is a Trademark of Chime Financial, Inc.</p>
+                    <p>On-time payment history may have a positive impact on your credit score. Late payment may negatively impact your credit score. Chime will report your activities to Transunion®, Experian®, and Equifax®. Impact on your credit may vary, as Credit scores are independently determined by credit bureaus based on a number of factors including the financial decisions you make with other financial services organizations.</p>
+                    <p>Fees apply to outbound instant transfers and out-of-network transactions. Other costs may apply to optional credit products. A full list of fees and costs can be found here.</p>
+                    <p><sup>1</sup>Out-of-network ATM withdrawal and OTC advance fees may apply. View The Bancorp agreement or Stride agreement for details; see back of card for issuer.</p>
+                    <p><sup>2</sup>SpotMe® on Credit is an optional, no interest/no fee overdraft line of credit tied to the Secured Deposit Account. SpotMe on Debit is an optional, no fee service attached to your Chime Checking Account (individually or collectively, "SpotMe"). Eligibility for SpotMe requires $200 or more in qualifying direct deposits to your Chime Checking Account each month.</p>
+                    <p>Qualifying members will be allowed to overdraw their Chime Checking Account and/or their Secured Deposit Account up to $20 in total, but may be later eligible for a higher combined limit of up to $200 or more based on member’s Chime account history, direct deposit frequency and amount, spending activity and other risk-based factors. Your SpotMe Limit will be displayed to you within the Chime mobile app. You will receive notice of any changes to your SpotMe Limit. SpotMe for Credit and SpotMe on Debit share a single SpotMe limit. Your SpotMe Limit may change at any time, at Chime or its banking partners’ discretion. Although there are no overdraft fees, there may be out-of-network or third-party fees associated with ATM transactions or OTC cash withdrawal fees at retailers. SpotMe won’t cover non-card transactions, including ACH transfers, Pay Anyone transfers, or Chime Checkbook transactions. <a href="#" style="text-decoration: underline; color: black;"> SpotMe Terms and Conditions</a>.</p>
+                    <p><sup>3</sup>To be eligible for MyPay, you must receive qualifying direct deposits to your Chime Checking Account in the preceding 36 days as set forth in the MyPay Agreement. A qualifying direct deposit is a deposit from an employer, payroll provider, gig economy payer, government benefits payer, or other permitted source of income by Automated Clearing House (“ACH”) or Original Credit Transaction (“OCT”). Your MyPay Credit Limit and Maximum Available Advance may change at any time. MyPay is a line of credit and available limits are based on estimated income and risk-based criteria. Eligible members may be offered a $20 - $500 Credit Limit per pay period. Your Credit Limit and Maximum Available Advance will be displayed to you within the Chime app. MyPay is currently only available to eligible Chime members in certain states. Other restrictions may apply. See <a href="#" style="text-decoration: underline; color: black;">Bancorp MyPay Agreement or Stride MyPay Agreement</a> for details.</p>
+                    <p><sup>4</sup>Option to get funds instantly for $2 per advance or get funds for free within 24 hours. See <a href="#" style="text-decoration: underline; color: black;">Bancorp MyPay Agreement or Stride MyPay Agreement</a> for details.</p>
+                    <p><sup>5</sup>Early access to direct deposit funds depends on the timing of the submission of the payment file from the payer. We generally make these funds available on the day the payment file is received, which may be up to 2 days earlier than the scheduled payment date.</p>
+                    <p><sup>6</sup>Out-of-network ATM withdrawal and over the counter advance fees may apply except at MoneyPass ATMs in a 7-Eleven, or any Allpoint or Visa Plus Alliance ATM.</p>
+                    <p><sup>7</sup>Based on a representative study conducted by Experian® in January 2024, members who made their first purchase with Credit Builder between June 2022 and October 2022 observed an average FICO® Score 8 increase of 30 points after approximately 8 months. On-time payment history can have a positive impact on your credit score. Late payment may negatively impact your credit score.</p>
+                    <p><sup>8</sup>To apply for a Chime Card, you must also open a Chime Checking Account.</p>
+                    <P><sup>9</sup>Sometimes instant transfers can be delayed. The recipient must use a valid debit card to claim funds. Once you are approved for a Chime Spending Account, see your issuing bank’s Deposit Account Agreement for full Pay Friends Transfers details. Please see the back of your Chime debit card for your issuing bank.See Terms and Conditions</P>
+                    <P><sup>10</sup>The Annual Percentage Yield ("APY") for the Chime Savings Account is variable and may change at any time. The disclosed APY rate is effective as of 10/15/2025. No minimum balance required. Must have $0.01 in savings to earn interest. The marketed Chime+ APY is available only while you maintain Chime+ status, otherwise the standard non-Chime+ APY will apply. See <a href="#" style="text-decoration: underline; color: black;">Chime+ Terms and Conditions </a> for more details.</P>   
+                    <P><sup>11</sup>National average APY rate is variable, current rates reported by the FDIC <a href="#" style="text-decoration: underline; color: black;">here</a>.</P>   
+                    <P><sup>12</sup>Once the retailer accepts your cash, the funds will be transferred to your selected Chime Account. Barcode and debit card cash deposits land in the Checking Account. Credit Builder card cash deposits first go through your Card Account and then land in your Secured Account. Cash deposit fees may apply if using a retailer other than Walgreens and Duane Reade.</P>   
+                    <P><sup>13</sup>You must notify your financial institution immediately of any unauthorized use. For specific restrictions, limitations and other details, please consult your issuer.</P>       
+                    <P><a href="#" style="text-decoration: underline; color: black;">Licenses</a></P>   
+                    <P>Chime Capital, LLC, Nationwide Multistate Licensing System ("NMLS") ID 2316451</P>   
+                    <P>Chime Payments, Inc., Nationwide Multistate Licensing System (“NMLS”) ID 2538752</P>   
+                    <P>Address: 101 California Street, Floor 5, San Francisco, CA 94111, United States.</P>   
+                    <P><b>No customer support available at HQ.</b> Customer support details available on the website.</P>   
+                    <P>© 2013-2025 Chime Financial, Inc. All rights reserved.</P>   
+                      
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</body>
+</html>
